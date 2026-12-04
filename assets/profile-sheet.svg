@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+  <title id="t">Drawing sheet: engineer in the loop</title>
+  <desc id="d">Drawing sheet on paper. A revision table lists work drawn in pencil by an AI agent and checked in ink by an engineer: fasteners matched to picked holes, an assembly audited against design rules, mooring loads calculated, EU port procurement scanned, and a four-deck engine built in Rust. The next item is awaiting engineer review, see note 5. Notes: all assumptions stated explicitly; every result traceable to its sources and methods; validated against real tools; automation and AI make specialist work easier to review, repeat and trust; the engineer stays in control.</desc>
+  <style>
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#1b2838}
+    .pen{fill:#5b6270}
+    .red{fill:#b42318}
+    .frame{fill:none;stroke:#1b2838;stroke-width:1.6}
+    .rule{fill:none;stroke:#1b2838;stroke-width:1}
+    .hair{fill:none;stroke:#1b2838;stroke-width:.6;stroke-opacity:.45}
+    .lbl{font-size:10.5px;font-weight:600;letter-spacing:.04em}
+    .zone{font-size:10.5px;text-anchor:middle}
+    .h{font-size:14px;font-weight:700;letter-spacing:.06em}
+    .area{font-size:12px;font-weight:700;letter-spacing:.04em}
+    .desc{font-size:14px}
+    .c{text-anchor:middle}
+    .note{font-size:13px}
+    .tick{fill:none;stroke:#b42318;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .row{animation:show .45s ease-out backwards}
+    .r0{animation-delay:.2s}.r1{animation-delay:.6s}.r2{animation-delay:1s}
+    .r3{animation-delay:1.4s}.r4{animation-delay:1.8s}.r5{animation-delay:2.2s}
+    .tk{stroke-dasharray:30;animation:draw .35s ease-out backwards}
+    .t0{animation-delay:2.8s}.t1{animation-delay:3.15s}.t2{animation-delay:3.5s}
+    .t3{animation-delay:3.85s}.t4{animation-delay:4.2s}.t5{animation-delay:4.6s}
+    @keyframes show{from{opacity:0}}
+    @keyframes draw{from{stroke-dashoffset:30}}
+    @media (prefers-reduced-motion:reduce){.row,.tk{animation:none}}
+  </style>
+
+  <!-- Sheet and frame -->
+  <rect width="960" height="600" fill="#f3efe4"/>
+  <rect x="8" y="8" width="944" height="584" class="hair"/>
+  <rect x="28" y="28" width="904" height="544" class="frame"/>
+
+  <!-- Zone marks -->
+  <path d="M178.7 8V28M329.3 8V28M480 8V28M630.7 8V28M781.3 8V28M178.7 572V592M329.3 572V592M480 572V592M630.7 572V592M781.3 572V592M8 164H28M8 300H28M8 436H28M932 164H952M932 300H952M932 436H952" class="hair"/>
+  <g class="zone">
+    <text x="103.3" y="22">1</text><text x="254" y="22">2</text><text x="404.7" y="22">3</text>
+    <text x="555.3" y="22">4</text><text x="706" y="22">5</text><text x="856.7" y="22">6</text>
+    <text x="103.3" y="586">1</text><text x="254" y="586">2</text><text x="404.7" y="586">3</text>
+    <text x="555.3" y="586">4</text><text x="706" y="586">5</text><text x="856.7" y="586">6</text>
+    <text x="18" y="100">A</text><text x="18" y="236">B</text><text x="18" y="372">C</text><text x="18" y="508">D</text>
+    <text x="942" y="100">A</text><text x="942" y="236">B</text><text x="942" y="372">C</text><text x="942" y="508">D</text>
+  </g>
+
+  <!-- Revisions -->
+  <text x="48" y="64" class="h">REVISIONS</text>
+  <rect x="48" y="76" width="568" height="268" class="rule"/>
+  <path d="M48 104H616" class="rule"/>
+  <path d="M48 144H616M48 184H616M48 224H616M48 264H616M48 304H616" class="hair"/>
+  <path d="M92 76V344M184 76V344M476 76V344M546 76V344" class="rule"/>
+  <g class="lbl">
+    <text x="70" y="94" class="c">REV</text>
+    <text x="102" y="94">AREA</text>
+    <text x="194" y="94">DESCRIPTION</text>
+    <text x="511" y="94" class="c">DRAWN</text>
+    <text x="581" y="94" class="c">CHECKED</text>
+  </g>
+
+  <g class="row r0"><text x="70" y="129" class="c desc">A</text><text x="102" y="129" class="area">CAD</text><text x="194" y="129" class="desc pen">fasteners matched to picked holes</text><text x="511" y="129" class="c desc pen">AI</text></g>
+  <g class="row r1"><text x="70" y="169" class="c desc">B</text><text x="102" y="169" class="area">CAD</text><text x="194" y="169" class="desc pen">assembly audited against design rules</text><text x="511" y="169" class="c desc pen">AI</text></g>
+  <g class="row r2"><text x="70" y="209" class="c desc">C</text><text x="102" y="209" class="area">MARINE</text><text x="194" y="209" class="desc pen">mooring loads calculated</text><text x="511" y="209" class="c desc pen">AI</text></g>
+  <g class="row r3"><text x="70" y="249" class="c desc">D</text><text x="102" y="249" class="area">TENDERS</text><text x="194" y="249" class="desc pen">EU port procurement scanned</text><text x="511" y="249" class="c desc pen">AI</text></g>
+  <g class="row r4"><text x="70" y="289" class="c desc">E</text><text x="102" y="289" class="area">AUDIO</text><text x="194" y="289" class="desc pen">four-deck engine built in Rust</text><text x="511" y="289" class="c desc pen">AI</text></g>
+  <g class="row r5">
+    <text x="70" y="329" class="c desc">F</text><text x="102" y="329" class="area">NEXT</text><text x="194" y="329" class="desc pen">awaiting engineer review</text><text x="511" y="329" class="c desc pen">AI</text>
+    <rect x="557" y="316" width="16" height="16" fill="none" stroke="#1b2838" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M588 334H610L599 314Z" class="rule"/><text x="599" y="331" class="c" font-size="11" font-weight="700">5</text>
+  </g>
+
+  <g class="tick">
+    <path d="M572 124l6 6l12-13" class="tk t0"/>
+    <path d="M572 164l6 6l12-13" class="tk t1"/>
+    <path d="M572 204l6 6l12-13" class="tk t2"/>
+    <path d="M572 244l6 6l12-13" class="tk t3"/>
+    <path d="M572 284l6 6l12-13" class="tk t4"/>
+  </g>
+
+  <!-- Notes -->
+  <text x="640" y="64" class="h">NOTES</text>
+  <rect x="640" y="76" width="272" height="268" class="rule"/>
+  <g class="note">
+    <text x="654" y="108">1.</text><text x="674" y="108">All assumptions stated</text><text x="674" y="126">explicitly.</text>
+    <text x="654" y="154">2.</text><text x="674" y="154">Every result traceable to its</text><text x="674" y="172">sources and methods.</text>
+    <text x="654" y="200">3.</text><text x="674" y="200">Validated against real tools.</text>
+    <text x="654" y="228">4.</text><text x="674" y="228">Automation and AI make</text><text x="674" y="246">specialist work easier to</text><text x="674" y="264">review, repeat and trust.</text>
+    <path d="M649 297H671L660 277Z" class="rule"/><text x="660" y="294" class="c" font-size="11" font-weight="700">5</text>
+    <text x="674" y="292" font-weight="700">The engineer stays in control.</text>
+  </g>
+
+  <!-- Title block -->
+  <rect x="48" y="368" width="864" height="184" class="frame"/>
+  <path d="M520 368V552M712 368V552M48 474H520M520 429H712M520 490H712M712 474H912M712 513H912M812 474V552" class="rule"/>
+
+  <text x="58" y="386" class="lbl">TITLE</text>
+  <text x="58" y="425" font-size="30" font-weight="700" letter-spacing=".02em">ENGINEER IN THE LOOP</text>
+  <text x="58" y="452" font-size="14">CAD · marine and port engineering · Rust software</text>
+  <text x="58" y="494" class="lbl">MATERIAL</text>
+  <text x="58" y="520" font-size="14">Rust · C# · Python · TypeScript</text>
+
+  <text x="530" y="386" class="lbl">DESIGNED</text>
+  <text x="530" y="412" font-size="15">Engineer</text>
+  <text x="530" y="447" class="lbl">DRAWN</text>
+  <text x="530" y="473" font-size="15" class="pen">AI agent</text>
+  <text x="530" y="508" class="lbl">CHECKED</text>
+  <text x="530" y="534" font-size="15">Engineer</text>
+  <path d="M600 528l5 5l10-11" class="tick tk t5"/>
+
+  <text x="722" y="386" class="lbl">LINEWORK</text>
+  <path d="M722 406H752" stroke="#1b2838" stroke-width="2"/>
+  <text x="762" y="410" font-size="13">Ink: engineer</text>
+  <path d="M722 430H752" stroke="#5b6270" stroke-width="1.2"/>
+  <text x="762" y="434" font-size="13" class="pen">Pencil: AI agent</text>
+  <path d="M728 452l6 6l12-13" class="tick"/>
+  <text x="762" y="458" font-size="13" class="red">Tick: checked</text>
+
+  <text x="722" y="489" class="lbl">SCALE</text><text x="722" y="506" font-size="13">1:1</text>
+  <text x="822" y="489" class="lbl">UNITS</text><text x="822" y="506" font-size="13">SI</text>
+  <text x="722" y="528" class="lbl">SHEET</text><text x="722" y="545" font-size="13">1 / 1</text>
+  <text x="822" y="528" class="lbl">REV</text><text x="822" y="545" font-size="13">E</text>
+</svg>
