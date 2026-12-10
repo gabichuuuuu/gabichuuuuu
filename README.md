@@ -22,3 +22,4 @@ I develop AI-powered tools, applications and automations, and carry out applied 
 | Explicit assumptions | Inputs and hypotheses are stated next to the result |
 | Traceable results | Every figure leads back to its inputs, sources and method |
 | Validated against real tools | Tests run against the real application and compare with values computed in advance |
+| Engineer in control | The engineer decides what is done and approves every change |
