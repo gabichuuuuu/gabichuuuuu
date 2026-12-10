@@ -1,6 +1,6 @@
 I develop AI-powered tools, applications and automations, and carry out applied engineering research.
 
-## CAD automation for Solid Edge
+## CAD automation for Solid Edge and 3D CAD software
 
 | Project | What it does | Status |
 |---|---|---|
