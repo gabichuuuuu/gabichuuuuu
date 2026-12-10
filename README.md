@@ -1,1 +1,13 @@
-<img src="assets/profile-sheet.svg" width="100%" alt="Drawing sheet titled Engineer in the loop: CAD, marine and port engineering, Rust software. A revision table lists work drawn in pencil by an AI agent and checked in ink by an engineer: fasteners matched to picked holes, an assembly audited against design rules, mooring loads calculated, EU port procurement scanned and a four-deck engine built in Rust. The next item is awaiting engineer review, see note 5. Notes: all assumptions stated explicitly; every result traceable to its sources and methods; validated against real tools; automation and AI make specialist work easier to review, repeat and trust; the engineer stays in control.">
+## Work
+
+| Area | Projects |
+|---|---|
+| CAD automation · Solid Edge | [solid-edge-mcp](https://github.com/gabichuuuuu/solid-edge-mcp) · [SE_HardwareInserter](https://github.com/gabichuuuuu/SE_HardwareInserter) · SE_Assistant (coming soon) |
+| Marine engineering | [Nautic Analytics](https://github.com/gabichuuuuu/nautic-analytics-showcase) |
+| Audio software | [Platter-DJ](https://github.com/gabichuuuuu/Platter-DJ) |
+
+## How I work
+
+- Assumptions stated explicitly; results traceable to sources and methods.
+- Validated against real tools.
+- AI drafts, the engineer checks and signs off.
