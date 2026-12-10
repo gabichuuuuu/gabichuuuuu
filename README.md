@@ -10,4 +10,3 @@
 
 - Assumptions stated explicitly; results traceable to sources and methods.
 - Validated against real tools.
-- AI drafts, the engineer checks and signs off.
